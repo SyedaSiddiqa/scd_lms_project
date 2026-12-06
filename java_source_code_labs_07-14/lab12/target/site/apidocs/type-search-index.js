@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"<Unnamed>","l":"Book"},{"p":"<Unnamed>","l":"BookUnavailableException"},{"p":"<Unnamed>","l":"LibraryItem"},{"p":"<Unnamed>","l":"LibraryService"}];updateSearchResults();
